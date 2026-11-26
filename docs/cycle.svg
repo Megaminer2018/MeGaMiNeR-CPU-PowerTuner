@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="840" viewBox="0 0 1000 840">
+<rect width="100%" height="100%" rx="16" fill="#101923"/>
+<text x="42" y="44" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#f4f7fa">01 / Mining and tuning lifecycle</text>
+<text x="42" y="76" font-family="Arial,sans-serif" font-size="17" fill="#9fb6c6">Linux supervisor • supported direct and explicit C3 modes</text>
+<rect x="42" y="105" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="143" r="19" fill="#86d5be"/>
+<text x="77" y="149" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">1</text>
+<text x="113" y="134" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Operator configures pool and wallet</text>
+<text x="113" y="161" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Choose a verified engine, mode, algorithm and manual settings.</text>
+<path d="M500 182 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="205" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="243" r="19" fill="#86d5be"/>
+<text x="77" y="249" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">2</text>
+<text x="113" y="234" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Fingerprint hardware and engine</text>
+<text x="113" y="261" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Compatible saved state? Restore it; otherwise learn native profiles.</text>
+<path d="M500 282 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="305" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="343" r="19" fill="#86d5be"/>
+<text x="77" y="349" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">3</text>
+<text x="113" y="334" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Start owner mining</text>
+<text x="113" y="361" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Verify work, accepted shares and stable algorithm; no default fee.</text>
+<path d="M500 382 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="405" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="443" r="19" fill="#86d5be"/>
+<text x="77" y="449" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">4</text>
+<text x="113" y="434" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Screen CPU profiles</text>
+<text x="113" y="461" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Compare physical-core and SMT counts; preserve native intensity.</text>
+<path d="M500 482 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="505" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="543" r="19" fill="#86d5be"/>
+<text x="77" y="549" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">5</text>
+<text x="113" y="534" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Validate candidate</text>
+<text x="113" y="561" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">A/B/A baseline check, five-minute share test, reject unstable trials.</text>
+<path d="M500 582 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="605" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="643" r="19" fill="#86d5be"/>
+<text x="77" y="649" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">6</text>
+<text x="113" y="634" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Save and resume</text>
+<text x="113" y="661" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Atomic checkpoint; validated profile applied to subsequent mining.</text>
+<path d="M500 682 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="705" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="743" r="19" fill="#86d5be"/>
+<text x="77" y="749" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">7</text>
+<text x="113" y="734" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Pool selects new algorithm / machine restarts</text>
+<text x="113" y="761" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Known algorithm: reuse settings. New algorithm: tune if eligible.</text>
+<text x="42" y="823" font-family="Arial,sans-serif" font-size="13" fill="#9fb6c6">MeGaMiNeR CPU PowerTuner  •  v1.0-rc1  •  schematic, not a live screenshot</text></svg>

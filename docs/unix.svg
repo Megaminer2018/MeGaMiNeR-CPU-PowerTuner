@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
+<rect width="100%" height="100%" rx="16" fill="#101923"/>
+<text x="42" y="44" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#f4f7fa">04 / Linux and macOS setup</text>
+<text x="42" y="76" font-family="Arial,sans-serif" font-size="17" fill="#9fb6c6">Terminal • Linux tuning; macOS native-only</text>
+<rect x="42" y="105" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="143" r="19" fill="#86d5be"/>
+<text x="77" y="149" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">1</text>
+<text x="113" y="134" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Extract archive and verify engine</text>
+<text x="113" y="161" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">uname -m  |  python3 --version  |  sha256sum or shasum -a 256</text>
+<path d="M500 182 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="205" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="243" r="19" fill="#86d5be"/>
+<text x="77" y="249" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">2</text>
+<text x="113" y="234" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Edit direct.example.json</text>
+<text x="113" y="261" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">Choose algorithm and initially keep autotune false.</text>
+<path d="M500 282 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="305" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="343" r="19" fill="#86d5be"/>
+<text x="77" y="349" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">3</text>
+<text x="113" y="334" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Configure once</text>
+<text x="113" y="361" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">python3 portable.py setup --engine ... --sha256 ... --pool ... --wallet ... --extra ...</text>
+<path d="M500 382 v14 m-6 -6 l6 6 6 -6" fill="none" stroke="#86d5be" stroke-width="2"/>
+<rect x="42" y="405" width="916" height="77" rx="10" fill="#1c2b39" stroke="#435e71"/>
+<circle cx="77" cy="443" r="19" fill="#86d5be"/>
+<text x="77" y="449" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#10242c">4</text>
+<text x="113" y="434" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#edf5f7">Start and verify</text>
+<text x="113" y="461" font-family="Arial,sans-serif" font-size="16" fill="#bdcedb">python3 portable.py run  |  python3 portable.py paths  |  Ctrl+C to stop</text>
+<text x="42" y="523" font-family="Arial,sans-serif" font-size="13" fill="#9fb6c6">MeGaMiNeR CPU PowerTuner  •  v1.0-rc1  •  schematic, not a live screenshot</text></svg>

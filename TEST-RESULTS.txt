@@ -1,0 +1,46 @@
+test_config (test_offline.Test.test_config) ... ok
+test_fee_clock (test_offline.Test.test_fee_clock) ... ok
+test_profiles (test_offline.Test.test_profiles) ... ok
+test_topology (test_offline.Test.test_topology) ... ok
+test_trial_and_api (test_offline.Test.test_trial_and_api) ... ok
+test_tune (test_offline.Test.test_tune) ... MeGaMiNeR 1.0-rc1: tuning rx/0: 4 owner-funded profiles; no fee during trials
+MeGaMiNeR 1.0-rc1: rx/0: 4 workers, 100.0 H/s
+MeGaMiNeR 1.0-rc1: rx/0: 1 workers, 70.0 H/s
+MeGaMiNeR 1.0-rc1: rx/0: 2 workers, 180.0 H/s
+MeGaMiNeR 1.0-rc1: rx/0: 3 workers, 120.0 H/s
+MeGaMiNeR 1.0-rc1: rx/0 selected 2 workers; baseline 100.0, validated 180.0 H/s
+MeGaMiNeR 1.0-rc1: tuning rx/0: 4 owner-funded profiles; no fee during trials
+MeGaMiNeR 1.0-rc1: trial rejected: simulated failure
+ok
+test_autosave_cannot_overwrite_winner (test_lifecycle.Lifecycle.test_autosave_cannot_overwrite_winner) ... ok
+test_fee_transition (test_lifecycle.Lifecycle.test_fee_transition) ... MeGaMiNeR 1.0-rc1: 2% developer time fee ACCEPTED — 84wdNeWMzwxhEjNwixqwUuVVuqDHjpaLnKtCA4wGw6WZZnMD2T9nokCcAxXHoidLsrUMEtJPYvuqVSf5oBZpLVk9F3G7DtU
+MeGaMiNeR 1.0-rc1: restored validated tuning state
+MeGaMiNeR 1.0-rc1: production verified: rx/0, 2 workers
+MeGaMiNeR 1.0-rc1: developer session starting; maximum 120 seconds including reconnect
+MeGaMiNeR 1.0-rc1: developer connection ready; credited payout not verified
+MeGaMiNeR 1.0-rc1: returning to operator account
+MeGaMiNeR 1.0-rc1: production verified: rx/0, 2 workers
+ok
+test_fine_candidates (test_lifecycle.Lifecycle.test_fine_candidates) ... ok
+test_readiness_delayed (test_lifecycle.Lifecycle.test_readiness_delayed) ... ok
+test_recovery_rollback (test_lifecycle.Lifecycle.test_recovery_rollback) ... MeGaMiNeR 1.0-rc1: 2% developer time fee OFF (not accepted)
+MeGaMiNeR 1.0-rc1: restored validated tuning state
+MeGaMiNeR 1.0-rc1: owner recovery 1: simulated startup timeout
+MeGaMiNeR 1.0-rc1: owner recovery 2: simulated startup timeout
+ok
+test_store_wallet_and_signature (test_lifecycle.Lifecycle.test_store_wallet_and_signature) ... ok
+test_tune_transition (test_lifecycle.Lifecycle.test_tune_transition) ... MeGaMiNeR 1.0-rc1: 2% developer time fee OFF (not accepted)
+MeGaMiNeR 1.0-rc1: production verified: rx/0, 2 workers
+ok
+test_connection_guard (test_release.Release.test_connection_guard) ... ok
+test_direct_config_and_reuse (test_release.Release.test_direct_config_and_reuse) ... ok
+test_explicit_engine_hash (test_release.Release.test_explicit_engine_hash) ... ok
+test_no_default_pool (test_release.Release.test_no_default_pool) ... ok
+test_switch_and_fee_guard (test_release.Release.test_switch_and_fee_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 10.052s
+
+OK
+
+Python compile and shell syntax checks: PASS

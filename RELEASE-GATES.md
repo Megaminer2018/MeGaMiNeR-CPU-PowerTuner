@@ -1,4 +1,6 @@
-# Release gate report — 1.0-rc1
+RC4 status: see RC4-AUDIT.md and TEST-RESULTS.txt for current results. The original release gate list below remains applicable; older references are historical.
+
+# Release gate report — 1.0-rc2
 
 ## Actual verification
 
@@ -12,7 +14,7 @@ Recovered v0.5 archive and modified its source. Prior user-side evidence on MeGa
 
 - [ ] Verify XMRig C3 release engine checksum/download and exact algorithm list; test upstream XMRig direct and MoneroOcean/C3 switching protocols separately.
 - [ ] Validate on one Ryzen, EPYC (including multi-NUMA/192-thread), Intel Xeon and representative ARM CPU. Verify accepted shares, fresh affinity, huge pages, MSR state, temperature, actual wall watts and rejected share rate. No automatic BIOS changes.
-- [ ] Add explicit wall/RAPL telemetry provider with measurement provenance, per-algorithm H/W (or accepted work/W), temperature cutoff, bounded trial power and stable baseline/candidate/baseline comparison. Missing telemetry must not be reported as zero power. Validate hardware controls only on supported models, opt-in, with rollback. Current code is hashrate-only.
+- [ ] Add explicit wall/RAPL telemetry provider with measurement provenance, per-algorithm H/W (or accepted work/W), temperature cutoff, bounded trial power and stable baseline/candidate/baseline comparison. Missing telemetry must not be reported as zero power. Validate hardware controls only on supported models, opt-in, with rollback. RC4 has optional package-energy and temperature readouts plus a non-applied efficiency candidate; actual wall power, calibrated sensors, thermal limits and hardware-specific controls remain unvalidated.
 - [ ] Implement native Windows processor groups and macOS topology/affinity where meaningful; test stop/crash/restart and cache, Windows permissions, signed packaging, macOS security/signing. Do not label native-only launchers full AutoTune.
 - [ ] Test HiveOS custom package install, h-config/h-run/h-stats, 24h watchdog behavior and log permissions, multi-algorithm switches, reboot/power interruption and upgrade persistence. Confirm fee consent, actual payout and no default redirect; no fee route for other pools.
 - [ ] Implement and live-test official mmpOS and RabidOS native adapters, dashboard statistics, supervisor compatibility and state preservation.

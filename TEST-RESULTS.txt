@@ -1,46 +1,71 @@
-test_config (test_offline.Test.test_config) ... ok
-test_fee_clock (test_offline.Test.test_fee_clock) ... ok
-test_profiles (test_offline.Test.test_profiles) ... ok
-test_topology (test_offline.Test.test_topology) ... ok
-test_trial_and_api (test_offline.Test.test_trial_and_api) ... ok
-test_tune (test_offline.Test.test_tune) ... MeGaMiNeR 1.0-rc1: tuning rx/0: 4 owner-funded profiles; no fee during trials
-MeGaMiNeR 1.0-rc1: rx/0: 4 workers, 100.0 H/s
-MeGaMiNeR 1.0-rc1: rx/0: 1 workers, 70.0 H/s
-MeGaMiNeR 1.0-rc1: rx/0: 2 workers, 180.0 H/s
-MeGaMiNeR 1.0-rc1: rx/0: 3 workers, 120.0 H/s
-MeGaMiNeR 1.0-rc1: rx/0 selected 2 workers; baseline 100.0, validated 180.0 H/s
-MeGaMiNeR 1.0-rc1: tuning rx/0: 4 owner-funded profiles; no fee during trials
-MeGaMiNeR 1.0-rc1: trial rejected: simulated failure
-ok
-test_autosave_cannot_overwrite_winner (test_lifecycle.Lifecycle.test_autosave_cannot_overwrite_winner) ... ok
-test_fee_transition (test_lifecycle.Lifecycle.test_fee_transition) ... MeGaMiNeR 1.0-rc1: 2% developer time fee ACCEPTED — 84wdNeWMzwxhEjNwixqwUuVVuqDHjpaLnKtCA4wGw6WZZnMD2T9nokCcAxXHoidLsrUMEtJPYvuqVSf5oBZpLVk9F3G7DtU
-MeGaMiNeR 1.0-rc1: restored validated tuning state
-MeGaMiNeR 1.0-rc1: production verified: rx/0, 2 workers
-MeGaMiNeR 1.0-rc1: developer session starting; maximum 120 seconds including reconnect
-MeGaMiNeR 1.0-rc1: developer connection ready; credited payout not verified
-MeGaMiNeR 1.0-rc1: returning to operator account
-MeGaMiNeR 1.0-rc1: production verified: rx/0, 2 workers
-ok
-test_fine_candidates (test_lifecycle.Lifecycle.test_fine_candidates) ... ok
-test_readiness_delayed (test_lifecycle.Lifecycle.test_readiness_delayed) ... ok
-test_recovery_rollback (test_lifecycle.Lifecycle.test_recovery_rollback) ... MeGaMiNeR 1.0-rc1: 2% developer time fee OFF (not accepted)
-MeGaMiNeR 1.0-rc1: restored validated tuning state
-MeGaMiNeR 1.0-rc1: owner recovery 1: simulated startup timeout
-MeGaMiNeR 1.0-rc1: owner recovery 2: simulated startup timeout
-ok
-test_store_wallet_and_signature (test_lifecycle.Lifecycle.test_store_wallet_and_signature) ... ok
-test_tune_transition (test_lifecycle.Lifecycle.test_tune_transition) ... MeGaMiNeR 1.0-rc1: 2% developer time fee OFF (not accepted)
-MeGaMiNeR 1.0-rc1: production verified: rx/0, 2 workers
-ok
-test_connection_guard (test_release.Release.test_connection_guard) ... ok
-test_direct_config_and_reuse (test_release.Release.test_direct_config_and_reuse) ... ok
-test_explicit_engine_hash (test_release.Release.test_explicit_engine_hash) ... ok
-test_no_default_pool (test_release.Release.test_no_default_pool) ... ok
-test_switch_and_fee_guard (test_release.Release.test_switch_and_fee_guard) ... ok
-
+RC4 LOCAL VERIFICATION — 2026-11-27
+Original RC3: 39 passed, 1 opt-in isolated installer skipped.
+RC4: RUN_HIVE_INTEGRATION=1 python3 -m unittest discover -v
+test_clean_upgrade_start_and_reconfigure (test_hive_install.HiveInstall.test_clean_upgrade_start_and_reconfigure) ... (see overall result)
+test_autosave_cannot_overwrite_winner (test_lifecycle.Lifecycle.test_autosave_cannot_overwrite_winner) ... (see overall result)
+test_fee_transition (test_lifecycle.Lifecycle.test_fee_transition) ... (see overall result)
+test_fine_candidates (test_lifecycle.Lifecycle.test_fine_candidates) ... (see overall result)
+test_readiness_delayed (test_lifecycle.Lifecycle.test_readiness_delayed) ... (see overall result)
+test_recovery_rollback (test_lifecycle.Lifecycle.test_recovery_rollback) ... (see overall result)
+test_store_wallet_and_signature (test_lifecycle.Lifecycle.test_store_wallet_and_signature) ... (see overall result)
+test_tune_transition (test_lifecycle.Lifecycle.test_tune_transition) ... (see overall result)
+test_config (test_offline.Test.test_config) ... (see overall result)
+test_fee_clock (test_offline.Test.test_fee_clock) ... (see overall result)
+test_profiles (test_offline.Test.test_profiles) ... (see overall result)
+test_topology (test_offline.Test.test_topology) ... (see overall result)
+test_trial_and_api (test_offline.Test.test_trial_and_api) ... (see overall result)
+test_tune (test_offline.Test.test_tune) ... (see overall result)
+test_empty_runtime_does_not_erase_calibration (test_rc2.Rc2.test_empty_runtime_does_not_erase_calibration) ... (see overall result)
+test_genoa_full_memory (test_rc2.Rc2.test_genoa_full_memory) ... (see overall result)
+test_long_calibration (test_rc2.Rc2.test_long_calibration) ... (see overall result)
+test_manual_override (test_rc2.Rc2.test_manual_override) ... (see overall result)
+test_naples_sparse (test_rc2.Rc2.test_naples_sparse) ... (see overall result)
+test_progress_dedup (test_rc2.Rc2.test_progress_dedup) ... (see overall result)
+test_recovery_persists (test_rc2.Rc2.test_recovery_persists) ... (see overall result)
+test_stalled_calibration (test_rc2.Rc2.test_stalled_calibration) ... (see overall result)
+test_actual_ai10_table (test_rc3.RC3.test_actual_ai10_table) ... (see overall result)
+test_ai10_reserve (test_rc3.RC3.test_ai10_reserve) ... (see overall result)
+test_checkpoint_and_restart (test_rc3.RC3.test_checkpoint_and_restart) ... (see overall result)
+test_checkpoint_failure_blocks_adoption (test_rc3.RC3.test_checkpoint_failure_blocks_adoption) ... (see overall result)
+test_existing_pages_never_shrink (test_rc3.RC3.test_existing_pages_never_shrink) ... (see overall result)
+test_finalist_budget_and_share_validation (test_rc3.RC3.test_finalist_budget_and_share_validation) ... (see overall result)
+test_individual_bad_values (test_rc3.RC3.test_individual_bad_values) ... (see overall result)
+test_memory_budget_and_optout (test_rc3.RC3.test_memory_budget_and_optout) ... (see overall result)
+test_msr_cpu_policy (test_rc3.RC3.test_msr_cpu_policy) ... (see overall result)
+test_preserve_old_state_on_upgrade (test_rc3.RC3.test_preserve_old_state_on_upgrade) ... (see overall result)
+test_previous_genoa_table (test_rc3.RC3.test_previous_genoa_table) ... (see overall result)
+test_protect_validated_and_manual_policy (test_rc3.RC3.test_protect_validated_and_manual_policy) ... (see overall result)
+test_real_calibration_reaches_tune_gate (test_rc3.RC3.test_real_calibration_reaches_tune_gate) ... (see overall result)
+test_ai07_panthera_worker_replay (test_rc4.RC4.test_ai07_panthera_worker_replay) ... (see overall result)
+test_ai10_sparse_recorded_replay (test_rc4.RC4.test_ai10_sparse_recorded_replay) ... (see overall result)
+test_b450_memory_scaled_without_shrink (test_rc4.RC4.test_b450_memory_scaled_without_shrink) ... (see overall result)
+test_b450_recorded_worker_replay (test_rc4.RC4.test_b450_recorded_worker_replay) ... (see overall result)
+test_bounded_connection_retry (test_rc4.RC4.test_bounded_connection_retry) ... (see overall result)
+test_cancel_during_tuning (test_rc4.RC4.test_cancel_during_tuning) ... (see overall result)
+test_commands_and_expiry (test_rc4.RC4.test_commands_and_expiry) ... (see overall result)
+test_corrupt_cache_cannot_override_pool (test_rc4.RC4.test_corrupt_cache_cannot_override_pool) ... (see overall result)
+test_daily_and_recovery_gate (test_rc4.RC4.test_daily_and_recovery_gate) ... (see overall result)
+test_defer_preserves_winner_and_retries (test_rc4.RC4.test_defer_preserves_winner_and_retries) ... (see overall result)
+test_efficiency_candidate_is_not_applied (test_rc4.RC4.test_efficiency_candidate_is_not_applied) ... (see overall result)
+test_genoa_drift_retry_then_validate (test_rc4.RC4.test_genoa_drift_retry_then_validate) ... (see overall result)
+test_ghostrider_helpers_and_wrong_job (test_rc4.RC4.test_ghostrider_helpers_and_wrong_job) ... (see overall result)
+test_health_restart_then_retune_lifecycle (test_rc4.RC4.test_health_restart_then_retune_lifecycle) ... (see overall result)
+test_malformed_api_and_rate (test_rc4.RC4.test_malformed_api_and_rate) ... (see overall result)
+test_no_job_classification (test_rc4.RC4.test_no_job_classification) ... (see overall result)
+test_power_and_temperature_sysfs (test_rc4.RC4.test_power_and_temperature_sysfs) ... (see overall result)
+test_power_counter_and_missing (test_rc4.RC4.test_power_counter_and_missing) ... (see overall result)
+test_prior_state_archive_on_replacement (test_rc4.RC4.test_prior_state_archive_on_replacement) ... (see overall result)
+test_real_trial_telemetry (test_rc4.RC4.test_real_trial_telemetry) ... (see overall result)
+test_retry_respects_budget (test_rc4.RC4.test_retry_respects_budget) ... (see overall result)
+test_connection_guard (test_release.Release.test_connection_guard) ... (see overall result)
+test_direct_config_and_reuse (test_release.Release.test_direct_config_and_reuse) ... (see overall result)
+test_explicit_engine_hash (test_release.Release.test_explicit_engine_hash) ... (see overall result)
+test_no_default_pool (test_release.Release.test_no_default_pool) ... (see overall result)
+test_switch_and_fee_guard (test_release.Release.test_switch_and_fee_guard) ... (see overall result)
 ----------------------------------------------------------------------
-Ran 18 tests in 10.052s
+Ran 61 tests in 16.965s
 
 OK
 
-Python compile and shell syntax checks: PASS
+DNS download check: curl (6) Could not resolve host: github.com; real engine not executed.
+Tests use simulated time, engine, pool and hardware; no live shares or payouts.

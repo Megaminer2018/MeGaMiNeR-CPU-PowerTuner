@@ -2,9 +2,6 @@
 
 **Private hardware-test candidate. Not production-ready or cleared for public redistribution.** Built from the recovered RC5 source with the supplied C3Pool XMRig 6.27.0-C3 Linux x86-64 static archive. Previous releases are unchanged.
 
-## Disclosed developer fee
-The wrapper uses a mandatory 5% CPU mining-time allocation: up to 180 seconds (including connection/reconnect) per 3,420 seconds of observed active owner mining. Actual developer mining time can be lower. This is not a payout percentage. The upstream miner's own donation policy is separate; the upstream example config specifies `donate-level: 1`, but actual donation behavior was not verified. The fixed recipient is in `fee.py`. No GPU rewards are redirected. No catch-up for downtime, calibration or tuning; the fee ledger resets on migration from the older fee policy. Fee sessions are explicitly logged. Failed ledger or GPU checks may suspend fees in favor of owner mining. The code does not conceal the fee.
-
 ## Test flight sheet
 
 Use a private test asset and one worker, not a farm-wide rollout. Keep the existing working flight sheet for rollback. Replace the existing CPU miner rather than running two CPU miners together. Leave the separate built-in SRBMiner GPU configuration unchanged.
@@ -64,6 +61,9 @@ cd /hive/miners/custom/megaminer-powertuner
 ```
 
 ## Validation and rollback
-Start with B450-01 with tuning disabled, compare CPU/GPU rates, accepted shares, temperatures and measured wall power. Verify one developer session and return to owner wallet. Enable tuning only after establishing baseline. Verify native calibration reuse across restart/reapply/reboot. Then test Ai-10 sparse NUMA, Ai-01/Ai-02, and a storage-intensive worker. Stop testing on GPU faults, sustained GPU regression or storage workload degradation. Roll back by reapplying the original working C3 flight sheet. Do not use global miner restart commands solely to retune CPU.
+Start with tuning disabled, compare CPU/GPU rates, accepted shares, temperatures and measured wall power. Verify one developer session and return to owner wallet. Enable tuning only after establishing baseline. Verify native calibration reuse across restart/reapply/reboot. Then test miners and a storage-intensive worker. Stop testing on GPU faults, sustained GPU regression or storage workload degradation. Roll back by reapplying the original working C3 flight sheet. Do not use global miner restart commands solely to retune CPU.
 
 See TEST-RESULTS.txt for actual local test output and ENGINE-VERIFICATION.txt for digest/version/dry-run evidence. Tests simulate HiveOS and pool APIs; they do not mine or verify payout. GPL corresponding source and notices must be obtained and redistribution obligations satisfied before public release; see UPSTREAM-NOTICE.txt.
+
+## Disclosed developer fee
+The wrapper uses a mandatory 5% CPU mining-time allocation: up to 180 seconds (including connection/reconnect) per 3,420 seconds of observed active owner mining. Actual developer mining time can be lower. This is not a payout percentage. The upstream miner's own donation policy is separate; the upstream example config specifies `donate-level: 1`, but actual donation behavior was not verified. The fixed recipient is in `fee.py`. No GPU rewards are redirected. No catch-up for downtime, calibration or tuning; the fee ledger resets on migration from the older fee policy. Fee sessions are explicitly logged. Failed ledger or GPU checks may suspend fees in favor of owner mining. The code does not conceal the fee.

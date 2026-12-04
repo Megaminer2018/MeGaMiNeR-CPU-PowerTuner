@@ -1,0 +1,148 @@
+test_clean_upgrade_start_and_reconfigure (test_hive_install.HiveInstall.test_clean_upgrade_start_and_reconfigure) ... ok
+test_autosave_cannot_overwrite_winner (test_lifecycle.Lifecycle.test_autosave_cannot_overwrite_winner) ... ok
+test_fee_transition (test_lifecycle.Lifecycle.test_fee_transition) ... MeGaMiNeR 2.0-rc1: 5% developer time fee MANDATORY (disclosed C3 edition) — 84wdNeWMzwxhEjNwixqwUuVVuqDHjpaLnKtCA4wGw6WZZnMD2T9nokCcAxXHoidLsrUMEtJPYvuqVSf5oBZpLVk9F3G7DtU
+MeGaMiNeR 2.0-rc1: restored validated tuning state
+MeGaMiNeR 2.0-rc1: GPU guard: no-gpu — no discrete AMD/NVIDIA display-class PCI devices found
+MeGaMiNeR 2.0-rc1: MSR policy: {'rdmsr': None, 'wrmsr': None}
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+MeGaMiNeR 2.0-rc1: developer session starting; maximum 180 seconds including reconnect
+MeGaMiNeR 2.0-rc1: developer connection ready; credited payout not verified
+MeGaMiNeR 2.0-rc1: returning to operator account
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+ok
+test_fine_candidates (test_lifecycle.Lifecycle.test_fine_candidates) ... ok
+test_readiness_delayed (test_lifecycle.Lifecycle.test_readiness_delayed) ... ok
+test_recovery_rollback (test_lifecycle.Lifecycle.test_recovery_rollback) ... MeGaMiNeR 2.0-rc1: 5% developer time fee NOT APPLICABLE
+MeGaMiNeR 2.0-rc1: restored validated tuning state
+MeGaMiNeR 2.0-rc1: GPU guard: no-gpu — no discrete AMD/NVIDIA display-class PCI devices found
+MeGaMiNeR 2.0-rc1: MSR policy: {'rdmsr': None, 'wrmsr': None}
+MeGaMiNeR 2.0-rc1: owner recovery 1: simulated startup timeout
+MeGaMiNeR 2.0-rc1: owner recovery 2: simulated startup timeout
+ok
+test_store_wallet_and_signature (test_lifecycle.Lifecycle.test_store_wallet_and_signature) ... ok
+test_tune_transition (test_lifecycle.Lifecycle.test_tune_transition) ... MeGaMiNeR 2.0-rc1: 5% developer time fee NOT APPLICABLE
+MeGaMiNeR 2.0-rc1: GPU guard: no-gpu — no discrete AMD/NVIDIA display-class PCI devices found
+MeGaMiNeR 2.0-rc1: MSR policy: {'rdmsr': None, 'wrmsr': None}
+MeGaMiNeR 2.0-rc1: AutoTune: ready
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+ok
+test_config (test_offline.Test.test_config) ... ok
+test_fee_clock (test_offline.Test.test_fee_clock) ... ok
+test_profiles (test_offline.Test.test_profiles) ... ok
+test_topology (test_offline.Test.test_topology) ... ok
+test_trial_and_api (test_offline.Test.test_trial_and_api) ... ok
+test_tune (test_offline.Test.test_tune) ... MeGaMiNeR 2.0-rc1: tuning rx/0: 3 bounded owner-funded profiles; no prefetch trials
+MeGaMiNeR 2.0-rc1: rx/0 selected 2 workers; baseline 100.0, measured 180.0 H/s; native prefetch unchanged
+MeGaMiNeR 2.0-rc1: tuning rx/0: 3 bounded owner-funded profiles; no prefetch trials
+ok
+test_empty_runtime_does_not_erase_calibration (test_rc2.Rc2.test_empty_runtime_does_not_erase_calibration) ... ok
+test_genoa_full_memory (test_rc2.Rc2.test_genoa_full_memory) ... ok
+test_long_calibration (test_rc2.Rc2.test_long_calibration) ... MeGaMiNeR 2.0-rc1: native calibration progress; fresh milestones 1
+MeGaMiNeR 2.0-rc1: native calibration progress; fresh milestones 2
+MeGaMiNeR 2.0-rc1: native calibration progress; fresh milestones 3
+ok
+test_manual_override (test_rc2.Rc2.test_manual_override) ... ok
+test_naples_sparse (test_rc2.Rc2.test_naples_sparse) ... ok
+test_progress_dedup (test_rc2.Rc2.test_progress_dedup) ... ok
+test_recovery_persists (test_rc2.Rc2.test_recovery_persists) ... ok
+test_stalled_calibration (test_rc2.Rc2.test_stalled_calibration) ... MeGaMiNeR 2.0-rc1: native calibration progress; fresh milestones 1
+ok
+test_actual_ai10_table (test_rc3.RC3.test_actual_ai10_table) ... ok
+test_ai10_reserve (test_rc3.RC3.test_ai10_reserve) ... ok
+test_checkpoint_and_restart (test_rc3.RC3.test_checkpoint_and_restart) ... MeGaMiNeR 2.0-rc1: native calibration saved: 26 positive algorithm rates
+ok
+test_checkpoint_failure_blocks_adoption (test_rc3.RC3.test_checkpoint_failure_blocks_adoption) ... MeGaMiNeR 2.0-rc1: native checkpoint unavailable: disk full
+ok
+test_existing_pages_never_shrink (test_rc3.RC3.test_existing_pages_never_shrink) ... ok
+test_finalist_budget_and_share_validation (test_rc3.RC3.test_finalist_budget_and_share_validation) ... MeGaMiNeR 2.0-rc1: tuning rx/0: 4 bounded owner-funded profiles; no prefetch trials
+MeGaMiNeR 2.0-rc1: rx/0 selected 32 workers; baseline 100.0, measured 200.0 H/s; native prefetch unchanged
+ok
+test_individual_bad_values (test_rc3.RC3.test_individual_bad_values) ... ok
+test_memory_budget_and_optout (test_rc3.RC3.test_memory_budget_and_optout) ... ok
+test_msr_cpu_policy (test_rc3.RC3.test_msr_cpu_policy) ... ok
+test_preserve_old_state_on_upgrade (test_rc3.RC3.test_preserve_old_state_on_upgrade) ... ok
+test_previous_genoa_table (test_rc3.RC3.test_previous_genoa_table) ... ok
+test_protect_validated_and_manual_policy (test_rc3.RC3.test_protect_validated_and_manual_policy) ... ok
+test_real_calibration_reaches_tune_gate (test_rc3.RC3.test_real_calibration_reaches_tune_gate) ... MeGaMiNeR 2.0-rc1: 5% developer time fee NOT APPLICABLE
+MeGaMiNeR 2.0-rc1: GPU guard: no-gpu — no discrete AMD/NVIDIA display-class PCI devices found
+MeGaMiNeR 2.0-rc1: MSR policy: {'rdmsr': None, 'wrmsr': None}
+MeGaMiNeR 2.0-rc1: native calibration saved: 26 positive algorithm rates
+MeGaMiNeR 2.0-rc1: AutoTune: ready
+ok
+test_ai07_panthera_worker_replay (test_rc4.RC4.test_ai07_panthera_worker_replay) ... MeGaMiNeR 2.0-rc1: tuning panthera: 1 bounded owner-funded profiles; no prefetch trials
+MeGaMiNeR 2.0-rc1: panthera selected 64 workers; baseline 35623.3, measured 35623.3 H/s; native prefetch unchanged
+ok
+test_ai10_sparse_recorded_replay (test_rc4.RC4.test_ai10_sparse_recorded_replay) ... MeGaMiNeR 2.0-rc1: tuning rx/0: 4 bounded owner-funded profiles; no prefetch trials
+MeGaMiNeR 2.0-rc1: rx/0 selected 32 workers; baseline 9232.0, measured 10331.4 H/s; native prefetch unchanged
+ok
+test_b450_memory_scaled_without_shrink (test_rc4.RC4.test_b450_memory_scaled_without_shrink) ... ok
+test_b450_recorded_worker_replay (test_rc4.RC4.test_b450_recorded_worker_replay) ... MeGaMiNeR 2.0-rc1: tuning rx/0: 4 bounded owner-funded profiles; no prefetch trials
+MeGaMiNeR 2.0-rc1: rx/0 selected 24 workers; baseline 11547.5, measured 11547.5 H/s; native prefetch unchanged
+ok
+test_bounded_connection_retry (test_rc4.RC4.test_bounded_connection_retry) ... MeGaMiNeR 2.0-rc1: rx/0: trial connection unavailable (attempt 1): no job
+ok
+test_cancel_during_tuning (test_rc4.RC4.test_cancel_during_tuning) ... ok
+test_commands_and_expiry (test_rc4.RC4.test_commands_and_expiry) ... ok
+test_corrupt_cache_cannot_override_pool (test_rc4.RC4.test_corrupt_cache_cannot_override_pool) ... ok
+test_defer_preserves_winner_and_retries (test_rc4.RC4.test_defer_preserves_winner_and_retries) ... ok
+test_efficiency_candidate_is_not_applied (test_rc4.RC4.test_efficiency_candidate_is_not_applied) ... MeGaMiNeR 2.0-rc1: tuning rx/0: 4 bounded owner-funded profiles; no prefetch trials
+MeGaMiNeR 2.0-rc1: rx/0 selected 24 workers; baseline 11547.5, measured 11547.5 H/s; native prefetch unchanged
+ok
+test_genoa_drift_defers_and_preserves (test_rc4.RC4.test_genoa_drift_defers_and_preserves) ... MeGaMiNeR 2.0-rc1: tuning rx/0: 4 bounded owner-funded profiles; no prefetch trials
+ok
+test_ghostrider_helpers_and_wrong_job (test_rc4.RC4.test_ghostrider_helpers_and_wrong_job) ... ok
+test_health_restart_without_retune_lifecycle (test_rc4.RC4.test_health_restart_without_retune_lifecycle) ... MeGaMiNeR 2.0-rc1: 5% developer time fee NOT APPLICABLE
+MeGaMiNeR 2.0-rc1: restored validated tuning state
+MeGaMiNeR 2.0-rc1: GPU guard: no-gpu — no discrete AMD/NVIDIA display-class PCI devices found
+MeGaMiNeR 2.0-rc1: MSR policy: {'rdmsr': None, 'wrmsr': None}
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+MeGaMiNeR 2.0-rc1: AutoTune: profile applied
+MeGaMiNeR 2.0-rc1: sustained RandomX loss >=10% for 30 minutes; one CPU recovery restart; no automatic retune loop
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+MeGaMiNeR 2.0-rc1: AutoTune: profile applied
+ok
+test_malformed_api_and_rate (test_rc4.RC4.test_malformed_api_and_rate) ... ok
+test_no_daily_retune_and_bounded_recovery (test_rc4.RC4.test_no_daily_retune_and_bounded_recovery) ... ok
+test_no_job_classification (test_rc4.RC4.test_no_job_classification) ... ok
+test_power_and_temperature_sysfs (test_rc4.RC4.test_power_and_temperature_sysfs) ... ok
+test_power_counter_and_missing (test_rc4.RC4.test_power_counter_and_missing) ... ok
+test_prior_state_archive_on_replacement (test_rc4.RC4.test_prior_state_archive_on_replacement) ... ok
+test_real_trial_telemetry (test_rc4.RC4.test_real_trial_telemetry) ... MeGaMiNeR 2.0-rc1: rx/0: trial complete 2 workers, prefetch 1, 30s, 180.0 H/s, package watts 100.0
+ok
+test_retry_respects_budget (test_rc4.RC4.test_retry_respects_budget) ... MeGaMiNeR 2.0-rc1: rx/0: trial connection unavailable (attempt 1): no job
+ok
+test_ai01_actual_xid_replay (test_rc5.RC5.test_ai01_actual_xid_replay) ... ok
+test_existing_reset_blocks (test_rc5.RC5.test_existing_reset_blocks) ... ok
+test_fee_ledger_persists_and_no_catchup (test_rc5.RC5.test_fee_ledger_persists_and_no_catchup) ... ok
+test_gpu_context_disappears (test_rc5.RC5.test_gpu_context_disappears) ... ok
+test_gpu_fault_mid_trial_restores_profile (test_rc5.RC5.test_gpu_fault_mid_trial_restores_profile) ... MeGaMiNeR 2.0-rc1: 5% developer time fee NOT APPLICABLE
+MeGaMiNeR 2.0-rc1: restored validated tuning state
+MeGaMiNeR 2.0-rc1: MSR policy: {'rdmsr': None, 'wrmsr': None}
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+MeGaMiNeR 2.0-rc1: retune queued for current
+MeGaMiNeR 2.0-rc1: AutoTune: ready
+MeGaMiNeR 2.0-rc1: tuning deferred; previous configuration retained: new critical NVIDIA Xid or GPU recovery action: {'0000:c1:00.0': 'Reset', '0000:c2:00.0': 'None'}
+MeGaMiNeR 2.0-rc1: production verified: rx/0, 2 workers
+ok
+test_guard_blocks_trial (test_rc5.RC5.test_guard_blocks_trial) ... ok
+test_mandatory_hive_fee (test_rc5.RC5.test_mandatory_hive_fee) ... ok
+test_no_gpu (test_rc5.RC5.test_no_gpu) ... ok
+test_unavailable_driver_and_amd (test_rc5.RC5.test_unavailable_driver_and_amd) ... ok
+test_unavailable_telemetry (test_rc5.RC5.test_unavailable_telemetry) ... ok
+test_connection_guard (test_release.Release.test_connection_guard) ... ok
+test_direct_config_and_reuse (test_release.Release.test_direct_config_and_reuse) ... ok
+test_explicit_engine_hash (test_release.Release.test_explicit_engine_hash) ... ok
+test_no_default_pool (test_release.Release.test_no_default_pool) ... ok
+test_switch_and_fee_guard (test_release.Release.test_switch_and_fee_guard) ... ok
+test_atomic_unchanged_and_history_bound (test_v2.V2.test_atomic_unchanged_and_history_bound) ... ok
+test_fee_exact_and_legacy_ledger_reset (test_v2.V2.test_fee_exact_and_legacy_ledger_reset) ... ok
+test_guard_cache_and_recheck (test_v2.V2.test_guard_cache_and_recheck) ... ok
+test_pressure_and_disk (test_v2.V2.test_pressure_and_disk) ... ok
+test_tcp_and_tls (test_v2.V2.test_tcp_and_tls) ... ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 26.262s
+
+OK
+
+Python compileall and shell syntax checks: PASS
